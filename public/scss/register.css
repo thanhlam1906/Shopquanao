@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.box {
+  margin-top: 100px;
+  width: 100%;
+  height: 560px;
+  background: #ff6439;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box img {
+  height: 400px;
+  border-radius: 50%;
+  margin-right: 250px;
+}
+.box form {
+  width: 380px;
+  height: 420px;
+  background: #fff;
+  border-radius: 10px;
+  text-align: center;
+}
+.box form p:nth-child(1) {
+  margin-top: 30px;
+  font-size: 28px;
+  font-weight: 600;
+}
+.box form input {
+  width: 300px;
+  margin-bottom: 30px;
+  padding: 5px 10px;
+}
+.box form input[type=submit] {
+  font-weight: 600;
+  background: #ff6439;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.box form input[type=submit]:hover {
+  opacity: 0.9;
+}/*# sourceMappingURL=register.css.map */

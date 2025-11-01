@@ -1,0 +1,483 @@
+p {
+  margin: 0;
+}
+
+body {
+  position: relative;
+}
+
+#body .ten-trang {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+#body .ten-trang div img {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  margin-right: 15px;
+}
+#body .ten-trang div a {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ff6439;
+  margin: 0;
+}
+#body .ten-trang div a:hover {
+  text-decoration: none;
+}
+#body .ten-trang div p {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+#body .ten-trang .btnBack {
+  margin: 0;
+}
+#body .ten-trang .btnBack a {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+#body .ProductList .title {
+  background: #f3f3f3;
+  padding: 10px 0;
+}
+#body .ProductList .title ul {
+  list-style-type: none;
+  margin: 0;
+}
+#body .ProductList .title ul li {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+}
+#body .ProductList .title ul .check {
+  width: 50%;
+  text-align: left;
+  padding-left: 30px;
+}
+#body .ProductList .title ul .price {
+  width: 12.5%;
+}
+#body .ProductList .title ul .quantity {
+  width: 12.5%;
+}
+#body .ProductList .title ul .sum {
+  width: 12.5%;
+}
+#body .ProductList .title ul .action {
+  width: 12.5%;
+}
+#body .ProductList .listProduct {
+  background: #f3f3f3;
+  margin-top: 10px;
+}
+#body .ProductList .listProduct ul {
+  height: 40px;
+  margin: 0;
+  list-style-type: none;
+  border-bottom: 1px solid #c2bbbb;
+  border-top: none;
+}
+#body .ProductList .listProduct ul .check {
+  font-weight: 500;
+  width: 50%;
+  text-align: left;
+  padding-left: 30px;
+}
+#body .ProductList .listProduct ul .price {
+  font-weight: 500;
+  width: 12.5%;
+  color: #d0011b;
+}
+#body .ProductList .listProduct ul .quantity {
+  width: 12.5%;
+}
+#body .ProductList .listProduct ul .sum {
+  font-weight: 500;
+  width: 12.5%;
+  color: #d0011b;
+}
+#body .ProductList .listProduct ul .action {
+  width: 12.5%;
+}
+#body .ProductList .listProduct ul .action a {
+  opacity: 0.9;
+  font-weight: 600;
+}
+#body .ProductList .listProduct ul .action a.delete {
+  color: red;
+}
+#body .ProductList .listProduct ul .action a.update {
+  color: #064c75;
+}
+#body .ProductList .listProduct ul .action a:hover {
+  opacity: 1;
+  text-decoration: none;
+}
+#body .ProductList .listProduct .voucher {
+  margin-left: 30px;
+}
+#body .ProductList .listProduct .voucher img {
+  width: 20px;
+}
+#body .ProductList .listProduct .voucher p {
+  margin: 0 15px;
+}
+#body .ProductList .listProduct .voucher a {
+  font-weight: 500;
+}
+#body .ProductList .listProduct .voucher a:hover {
+  text-decoration: none;
+}
+#body .ProductList .listProduct .ShipPrice {
+  color: #064c75;
+  margin-left: 30px;
+}
+#body .ProductList .listProduct .ShipPrice p {
+  margin-left: 15px;
+  font-size: 15px;
+}
+#body .ProductList .buyNow {
+  padding: 0 30px;
+  background: #f3f3f3;
+}
+#body .ProductList .buyNow .row-1 {
+  height: 40px;
+  align-items: center;
+  justify-content: end;
+  border-bottom: 1px dashed #dfdede;
+}
+#body .ProductList .buyNow .row-1 img {
+  height: 20px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+#body .ProductList .buyNow .row-1 p {
+  margin: 0 15px;
+}
+#body .ProductList .buyNow .row-1 a:hover {
+  text-decoration: none;
+}
+#body .ProductList .buyNow .row-2 {
+  align-items: center;
+  justify-content: end;
+  height: 40px;
+  border-bottom: 1px dashed #dfdede;
+}
+#body .ProductList .buyNow .row-3 .select {
+  align-items: center;
+}
+#body .ProductList .buyNow .row-3 .select p {
+  margin: 0 20px;
+}
+#body .ProductList .buyNow .row-3 .select a {
+  font-weight: 600;
+  color: #d0011b;
+}
+#body .ProductList .buyNow .row-3 .select a:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+#body .ProductList .buyNow .row-3 .buy {
+  align-items: center;
+}
+#body .ProductList .buyNow .row-3 .buy p {
+  margin: 0 20px;
+}
+#body .ProductList .buyNow .row-3 .buy p .sale {
+  font-size: 12px;
+  color: #d0011b;
+  background: #e1adad;
+}
+#body .ProductList .buyNow .row-3 .buy p b {
+  font-size: 30px;
+  color: #d0011b;
+}
+#body .ProductList .buyNow .row-3 .buy a {
+  padding: 8px 40px;
+  color: #fff;
+  background: #d0011b;
+  border-radius: 5px;
+}
+#body .ProductList .buyNow .row-3 .buy a:hover {
+  text-decoration: none;
+  background: #df0320;
+}
+
+.modal-update {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+.modal-update.open {
+  display: flex;
+}
+.modal-update .modal-box {
+  margin-top: 200px;
+  width: 550px;
+  height: 280px;
+  background: #fff;
+  border-radius: 10px;
+}
+.modal-update .modal-box .modal-header span {
+  font-size: 40px;
+  color: #dc3545;
+}
+.modal-update .modal-box .modal-header span:hover {
+  cursor: pointer;
+}
+.modal-update .modal-box .modal-body .Amount input {
+  width: 50px;
+  height: 20px;
+}
+.modal-update .modal-box .modal-body .save {
+  padding: 0 20px;
+  background: #d0ae06;
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+}
+.modal-update .modal-box .modal-body .save:hover {
+  background: #d3b20a;
+}
+.modal-update .modal-box .footer {
+  background-color: #f8f9fa;
+  border-top: 1px solid #ddd;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding: 10px;
+}
+.modal-update .modal-box .footer button {
+  padding: 0 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.modal-update .modal-box .footer button:hover {
+  background-color: #c82333;
+}
+
+.modal-voucher {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+.modal-voucher.open {
+  display: flex;
+}
+.modal-voucher .modal-box {
+  position: fixed;
+  margin-top: 150px;
+  padding: 20px;
+  width: 750px;
+  height: 400px;
+  background: #fff;
+  border-radius: 10px;
+}
+.modal-voucher .modal-box .m-header {
+  display: flex;
+  justify-content: space-between;
+}
+.modal-voucher .modal-box .m-header h6 {
+  width: 160px;
+  padding: 0 10px;
+  border-bottom: 2px solid #d0011b;
+}
+.modal-voucher .modal-box .m-header span {
+  color: #d0011b;
+  font-size: 18px;
+}
+.modal-voucher .modal-box .m-header span:hover {
+  cursor: pointer;
+}
+.modal-voucher .modal-box .m-body {
+  height: 300px;
+  padding: 0 20px 20px 20px;
+  overflow-y: scroll;
+}
+.modal-voucher .modal-box .m-body .voucher {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.modal-voucher .modal-box .m-body .voucher .v-left {
+  justify-content: center;
+  align-items: center;
+  background: #fe0303;
+  width: 30%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.modal-voucher .modal-box .m-body .voucher .v-left span img {
+  width: 30px;
+}
+.modal-voucher .modal-box .m-body .voucher .v-left span .id {
+  color: #000;
+  font-weight: 500;
+}
+.modal-voucher .modal-box .m-body .voucher .text {
+  padding: 5px;
+}
+.modal-voucher .modal-box .m-body .voucher .text .sale {
+  font-weight: 600;
+  font-size: 15px;
+}
+.modal-voucher .modal-box .m-body .voucher .text .detail {
+  font-size: 11px;
+}
+.modal-voucher .modal-box .m-body .voucher .text .drought {
+  font-size: 10px;
+}
+.modal-voucher .modal-box .m-body .voucher .text a {
+  font-size: 10px;
+  right: 0;
+}
+.modal-voucher .modal-box .m-body .voucher .text a.btn-save {
+  padding: 2px 5px;
+  color: #fff;
+  border-radius: 2px;
+}
+.modal-voucher .modal-box .m-body .voucher .text a.btn-save:hover {
+  text-decoration: none;
+  background: #044ed7;
+}
+.modal-voucher .modal-box .m-footer {
+  margin-top: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.modal-voucher .modal-box .m-footer button {
+  padding: 0 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.modal-voucher .modal-box .m-footer button:hover {
+  background-color: #c82333;
+}
+
+.modal-UseVoucher {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+.modal-UseVoucher.open {
+  display: flex;
+}
+.modal-UseVoucher .modal-box {
+  position: fixed;
+  margin-top: 150px;
+  padding: 10px;
+  width: 700px;
+  height: 400px;
+  background: #fff;
+  border-radius: 10px;
+}
+.modal-UseVoucher .modal-box .m-header {
+  display: flex;
+  justify-content: space-between;
+}
+.modal-UseVoucher .modal-box .m-header h6 {
+  width: 160px;
+  padding: 0 10px;
+  border-bottom: 2px solid #d0011b;
+}
+.modal-UseVoucher .modal-box .m-header span {
+  color: #d0011b;
+  font-size: 18px;
+}
+.modal-UseVoucher .modal-box .m-header span:hover {
+  cursor: pointer;
+}
+.modal-UseVoucher .modal-box .m-body {
+  height: 300px;
+  padding: 0 20px 20px 20px;
+  overflow-y: scroll;
+}
+.modal-UseVoucher .modal-box .m-body .voucher {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .v-left {
+  justify-content: center;
+  align-items: center;
+  background: #fe0303;
+  width: 30%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .v-left span img {
+  width: 30px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .v-left span .id {
+  color: #000;
+  font-weight: 500;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text {
+  padding: 5px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text .sale {
+  font-weight: 600;
+  font-size: 15px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text .detail {
+  font-size: 11px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text .drought {
+  font-size: 10px;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text a {
+  font-size: 10px;
+  right: 0;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text a.btn-use {
+  padding: 2px 5px;
+  color: #fff;
+  border-radius: 2px;
+  background: #0454e8;
+}
+.modal-UseVoucher .modal-box .m-body .voucher .text a.btn-use:hover {
+  text-decoration: none;
+  background: #044ed7;
+}
+.modal-UseVoucher .modal-box .m-footer {
+  margin-top: 5px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.modal-UseVoucher .modal-box .m-footer button {
+  padding: 0 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.modal-UseVoucher .modal-box .m-footer button:hover {
+  background-color: #c82333;
+}/*# sourceMappingURL=cart.css.map */

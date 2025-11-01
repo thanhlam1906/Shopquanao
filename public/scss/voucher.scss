@@ -1,0 +1,208 @@
+p {
+    margin: 0;
+}
+
+b-body {
+    .box {
+        box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+        .update-js {
+            .title {
+                width: 150px;
+                font-size: 16px;
+                font-weight: 500;
+                margin: 20px 0 0 20px;
+                padding: 0 0 0 18px;
+                border-bottom: 2px solid #d70404;
+            }
+
+            form {
+                margin-left: 20px;
+
+                input {
+                    width: 100%;
+                    padding-left: 5px;
+                    margin-bottom: 20px;
+                }
+
+                input[type=submit] {
+                    width: 150px;
+                    border-radius: 5px;
+                }
+            }
+        }
+
+        .listVoucher {
+            border-left: 1px solid #e6e6e6;
+
+            .title {
+                width: 150px;
+                font-size: 15px;
+                font-weight: 500;
+                margin: 20px 0 0 0;
+                padding: 0 0 0 12px;
+                border-bottom: 2px solid #d70404;
+            }
+
+            .boxList {
+                width: 100%;
+                height: 460px;
+                padding-right: 15px;
+                margin-top: 10px;
+                overflow-y: scroll;
+
+                .voucher {
+                    border: 1px solid #ccc;
+                    border-radius: 10px;
+
+                    .v-left {
+                        justify-content: center;
+                        align-items: center;
+                        background: #fe0303;
+                        width: 30%;
+                        border-top-left-radius: 10px;
+                        border-bottom-left-radius: 10px;
+
+                        span {
+                            img {
+                                width: 30px;
+                            }
+
+                            .id {
+                                color: #000;
+                                font-weight: 500;
+                            }
+                        }
+                    }
+
+                    .text {
+                        padding: 5px;
+
+                        .sale {
+                            font-weight: 600;
+                            font-size: 15px;
+                        }
+
+                        .detail {
+                            font-size: 11px;
+                        }
+
+                        .drought {
+                            font-size: 10px;
+                        }
+
+                        a {
+                            font-size: 10px;
+
+                            &.btn-update {
+                                padding: 2px 5px;
+                                background: #c7b303;
+                                color: #000;
+                                border-radius: 2px;
+
+                                &:hover {
+                                    text-decoration: none;
+                                    background: #d7d704;
+                                }
+                            }
+
+                            &.btn-delete {
+                                padding: 2px 5px;
+                                background: #e60808;
+                                color: #fff;
+                                border-radius: 2px;
+
+                                &:hover {
+                                    text-decoration: none;
+                                    background: #d70404;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.modal-editVoucher {
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    &.open {
+        display: flex;
+    }
+
+    .modal-box {
+        position: fixed;
+        margin-top: 150px;
+        padding: 10px;
+        width: 600px;
+        height: 380px;
+        background: #fff;
+        border-radius: 10px;
+
+        .m-header {
+            display: flex;
+            justify-content: space-between;
+
+            h6 {
+                width: 120px;
+                margin-top: 8px;
+                padding: 0 13px;
+                border-bottom: 2px solid #d0011b;
+            }
+
+            span {
+                color: #d0011b;
+                font-size: 18px;
+
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+        }
+
+        .m-body {
+            width: 100%;
+            height: 280px;
+            padding: 0 20px 20px 20px;
+            form{
+                width: 100%;
+                input{
+                    width: 100%;
+                    margin-bottom: 23px;
+                    padding: 2px 5px;
+                }
+                input[type=submit]{
+                    width: 100px;
+                }
+            }
+        }
+
+        .m-footer {
+            margin-top: 5px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+
+            button {
+                padding: 0 10px;
+                background-color: #dc3545;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                    background-color: #c82333;
+                }
+            }
+        }
+    }
+}

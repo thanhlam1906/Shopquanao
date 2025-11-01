@@ -1,0 +1,110 @@
+b-body h6.title {
+  padding: 15px;
+  margin: 0;
+}
+b-body .box {
+  margin: 0px 15px 10px 15px;
+  padding-bottom: 1px;
+  height: 550px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+b-body .box .group-btn {
+  padding: 10px 19px;
+}
+b-body .box .group-btn .btn {
+  padding: 4px 25px;
+  border: 1px solid #ccc;
+  font-weight: 500;
+}
+b-body .box .group-btn .btnAll {
+  background-color: #0c6eb0;
+  color: #fff;
+}
+b-body .box .group-btn .btnAll:hover {
+  background-color: #085689;
+  color: #fff;
+}
+b-body .box .group-btn .btnChoDuyet {
+  background-color: #fd7e14;
+  color: #f1f1f1;
+}
+b-body .box .group-btn .btnChoDuyet:hover {
+  background-color: #e26b0a;
+  color: #fff;
+}
+b-body .box .group-btn .btnChoThanhToan {
+  background-color: #dc3545;
+  color: #f1f1f1;
+}
+b-body .box .group-btn .btnChoThanhToan:hover {
+  background-color: #ba1828;
+  color: #fff;
+}
+b-body .box .group-btn .btnDaThanhToan {
+  background-color: #007bff;
+  color: #f1f1f1;
+}
+b-body .box .group-btn .btnDaThanhToan:hover {
+  background-color: rgb(14, 93, 146);
+  color: #fff;
+}
+b-body .box .group-btn .btnHoanThanh {
+  background-color: #28a745;
+  color: #f1f1f1;
+}
+b-body .box .group-btn .btnHoanThanh:hover {
+  background-color: #1b8d36;
+  color: #fff;
+}
+b-body .box .statistic p {
+  margin-left: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 15px 0 0 0;
+}
+b-body .box .statistic .table-statistic {
+  margin: 0 10px 0 20px;
+  overflow-y: scroll;
+}
+b-body .box .statistic .table-statistic table {
+  width: 100%;
+  padding: 10px 0;
+  border-collapse: collapse;
+}
+b-body .box .statistic .table-statistic table th,
+b-body .box .statistic .table-statistic table td,
+b-body .box .statistic .table-statistic table tr {
+  border: none;
+}
+b-body .box .statistic .table-statistic table tr {
+  border-bottom: 1px solid #e9e9e9;
+}
+b-body .box .statistic .table-statistic table .ma-don-hang {
+  color: #007bff;
+  font-weight: 500;
+}
+b-body .box .statistic .table-statistic table .ten-user,
+b-body .box .statistic .table-statistic table .trang-thai {
+  padding: 4px 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+b-body .box .statistic .table-statistic table .ngay-tao-don {
+  font-size: 14px;
+}
+b-body .box .statistic .table-statistic table .price {
+  font-weight: 500;
+  color: #f01818;
+}
+b-body .box .statistic .table-statistic table .btnView a {
+  margin-right: 30px;
+}
+
+.do {
+  color: #e33737;
+}
+
+.xanh {
+  color: #1a1ae4;
+}/*# sourceMappingURL=statistic.css.map */

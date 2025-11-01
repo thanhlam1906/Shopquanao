@@ -1,0 +1,297 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.xanh {
+  color: #5b73e8;
+}
+
+.do {
+  color: red;
+}
+
+.progress {
+  height: 10px;
+  margin-top: 10px;
+}
+
+#main #mega-menu {
+  position: fixed;
+  width: 220px;
+  bottom: 0;
+  height: 100%;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+#main #mega-menu .head-menu {
+  padding: 10px;
+  border-bottom: 1px solid #f1f1f1;
+}
+#main #mega-menu .head-menu img {
+  width: 30px;
+  border-radius: 8px;
+}
+#main #mega-menu .head-menu h6 {
+  margin: 0 12px;
+}
+#main #mega-menu .body-menu {
+  padding: 10px;
+}
+#main #mega-menu .body-menu .title {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 11px;
+  font-weight: 600;
+}
+#main #mega-menu .body-menu ul {
+  padding-left: 15px;
+  list-style-type: none;
+}
+#main #mega-menu .body-menu ul li {
+  margin: 15px 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+#main #mega-menu .body-menu ul li a {
+  color: #7b8190;
+}
+#main #mega-menu .body-menu ul li a.active {
+  color: #5b73e8;
+}
+#main #mega-menu .body-menu ul li a:hover {
+  text-decoration: none;
+  color: #5b73e8;
+}
+#main #mega-menu .body-menu ul li img {
+  width: 20px;
+}
+#main .page-content {
+  margin-left: 220px;
+}
+#main .page-content header {
+  height: 50px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+#main .page-content header .dropdown-item {
+  font-size: 14px;
+}
+#main .page-content b-body .content > h6 {
+  padding: 15px 0 10px 0;
+}
+#main .page-content b-body .content .statistical .box {
+  height: 120px;
+  border-radius: 5px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#main .page-content b-body .content .statistical .box h3 {
+  margin: 0;
+}
+#main .page-content b-body .content .statistical .box p.kind {
+  opacity: 0.8;
+  font-size: 12px;
+}
+#main .page-content b-body .content .statistical .box p.text {
+  opacity: 0.8;
+}
+#main .page-content b-body .content .statistical .box p.chi-tieu {
+  font-size: 11px;
+}
+#main .page-content b-body .content .top-list .box {
+  height: 350px;
+  border-radius: 5px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#main .page-content b-body .content .top-list .box .top-user {
+  border-right: 1px solid #ccc;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list {
+  padding: 0 0 10px 15px;
+  overflow-y: hidden;
+  max-height: 300px;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list:hover {
+  overflow-y: auto;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list::-webkit-scrollbar-button {
+  width: 0;
+  height: 0;
+  display: none;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user {
+  border-bottom: 1px solid #f1f1f1;
+  padding: 10px 0;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user p {
+  margin: 0;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user .stt {
+  width: 10%;
+  font-weight: 600;
+  color: #121d53;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user img {
+  width: 32px;
+  height: 30px;
+  border-radius: 50%;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user .name {
+  width: 40%;
+  color: #121d53;
+  padding: 0 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#main .page-content b-body .content .top-list .box .top-user .user-list .user .money {
+  width: 40%;
+  font-weight: 500;
+  color: red;
+  text-align: right;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .head .dropdown {
+  margin-top: -3px;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .head .dropdown a {
+  color: #121d53;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .head .dropdown a:hover {
+  text-decoration: none;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul {
+  width: 100%;
+  padding: 15px 10px 0 12px;
+  list-style-type: none;
+  overflow-y: hidden;
+  max-height: 300px;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul:hover {
+  overflow-y: auto;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul::-webkit-scrollbar-button {
+  width: 0;
+  height: 0;
+  display: none;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul li {
+  width: 100%;
+  display: flex;
+  height: 32px;
+  justify-content: space-between;
+  border-bottom: 1px solid #f1f1f1;
+  margin-bottom: 8px;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul li .name {
+  margin: 0;
+  width: 200px;
+  color: #121d53;
+  font-size: 14px;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#main .page-content b-body .content .top-list .box .top-selling-product .product_top ul li .progress {
+  width: 150px;
+  height: 5px;
+}
+#main .page-content b-body .content .recent-activity .box {
+  height: 350px;
+  border-radius: 5px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+#main .page-content b-body .content .recent-activity .box img {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  width: 100%;
+}
+#main .page-content b-body .content .recent-activity .box .box-content .social-source p {
+  font-size: 14px;
+}
+#main .page-content b-body .content .recent-activity .box .box-content .social-source img {
+  width: 30px;
+}
+#main .page-content b-body .content .recent-activity .box .box-content .text {
+  margin-top: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+#main .page-content b-body .content .list-product .table-list {
+  max-height: 480px;
+  margin: 25px 15px 15px 15px;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+  overflow: scroll;
+}
+#main .page-content b-body .content .list-product .table-list img {
+  margin: 10px 0;
+  width: 100px;
+  border: 1px solid #ccc;
+}
+#main .page-content b-body .content .list-product .table-list table {
+  width: 1240px;
+  border-collapse: collapse;
+}
+#main .page-content b-body .content .list-product .table-list table th,
+#main .page-content b-body .content .list-product .table-list table td,
+#main .page-content b-body .content .list-product .table-list table tr {
+  border: 2px solid #7b8190;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .ten-sanpham {
+  padding: 10px;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .gia-sanpham {
+  color: red;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .gia-sanpham span {
+  font-size: 22px;
+  font-weight: 500;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .mota-sanpham {
+  padding: 20px;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .loai-sanpham {
+  padding: 10px;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .btnUpdate:hover {
+  text-decoration: none;
+}
+#main .page-content b-body .content .list-product .table-list table tbody .btnDelete:hover {
+  text-decoration: none;
+}
+#main .page-content b-body .content .list-product .btnThem {
+  margin: 20px;
+}
+#main .page-content b-body .content .list-product .btnThem a {
+  padding: 5px 15px;
+  color: #fff;
+  border-radius: 5px;
+  font-weight: 500;
+}
+#main .page-content b-body .content .list-product .btnThem a:hover {
+  text-decoration: none;
+}
+#main .page-content .footer {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  margin-left: 1px;
+  padding: 15px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #6c757d;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+#main .page-content .footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+#main .page-content .footer .container .heart {
+  color: red;
+}
+#main .page-content .footer .container .crafted {
+  text-align: right;
+}/*# sourceMappingURL=dashboard.css.map */

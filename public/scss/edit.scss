@@ -1,0 +1,70 @@
+b-body {
+    display: flex;
+    justify-content: center;
+
+    .box {
+        margin-top: 30px;
+        width: 1000px;
+        height: 580px;
+        box-shadow: rgba(105, 111, 116, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+
+        .box-content {
+            padding: 20px 20px 20px 60px;
+
+            .title {
+                width: 140px;
+                padding-left: 10px;
+                font-weight: 500;
+                border-bottom: 2px solid #f45308;
+            }
+
+            form {
+                margin: 0 30px 30px 30px;
+                width: 800px;
+
+                input[type=text] {
+                    width: 600px;
+                    padding: 2px;
+                }
+
+                select {
+                    margin-left: 161px;
+                }
+
+                .img {
+                    input{
+                        display: none;
+                    }
+                    img {
+                        margin-left: 84px;
+                        height: 80px;
+                    }
+                    .select-anh-user{
+                        font-weight: 500;
+                        text-decoration: underline;
+                        color: rgb(3, 3, 116);
+                        &:hover{
+                            color: #1b07b3;
+                        }
+                    }
+                }
+
+                .group-btn {
+                    width: 100%;
+                    text-align: right;
+
+                    .btnQuayLai {
+                        padding: 2px 15px;
+                        font-weight: 500;
+                    }
+
+                    input[type=submit] {
+                        padding: 2px 15px;
+                        font-weight: 500;
+                        border-radius: 5px;
+                    }
+                }
+            }
+        }
+    }
+}

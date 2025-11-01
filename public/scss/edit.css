@@ -1,0 +1,58 @@
+b-body {
+  display: flex;
+  justify-content: center;
+}
+b-body .box {
+  margin-top: 30px;
+  width: 1000px;
+  height: 580px;
+  box-shadow: rgba(105, 111, 116, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+b-body .box .box-content {
+  padding: 20px 20px 20px 60px;
+}
+b-body .box .box-content .title {
+  width: 140px;
+  padding-left: 10px;
+  font-weight: 500;
+  border-bottom: 2px solid #f45308;
+}
+b-body .box .box-content form {
+  margin: 0 30px 30px 30px;
+  width: 800px;
+}
+b-body .box .box-content form input[type=text] {
+  width: 600px;
+  padding: 2px;
+}
+b-body .box .box-content form select {
+  margin-left: 161px;
+}
+b-body .box .box-content form .img input {
+  display: none;
+}
+b-body .box .box-content form .img img {
+  margin-left: 84px;
+  height: 80px;
+}
+b-body .box .box-content form .img .select-anh-user {
+  font-weight: 500;
+  text-decoration: underline;
+  color: rgb(3, 3, 116);
+}
+b-body .box .box-content form .img .select-anh-user:hover {
+  color: #1b07b3;
+}
+b-body .box .box-content form .group-btn {
+  width: 100%;
+  text-align: right;
+}
+b-body .box .box-content form .group-btn .btnQuayLai {
+  padding: 2px 15px;
+  font-weight: 500;
+}
+b-body .box .box-content form .group-btn input[type=submit] {
+  padding: 2px 15px;
+  font-weight: 500;
+  border-radius: 5px;
+}/*# sourceMappingURL=edit.css.map */

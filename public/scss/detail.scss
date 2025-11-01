@@ -1,0 +1,95 @@
+#body {
+    .product-list {
+        .col-left {
+            .box-detail {
+                height: 550px;
+                background: #f1f1f1;
+
+                .image {
+                    .group {
+                        >img {
+                            width: 220px;
+                            height: 250px;
+                            margin: 40px 0 10px 0;
+                        }
+
+                        p {
+                            img {
+                                width: 15px;
+                            }
+                        }
+
+                        .btnBack {
+                            text-align: center;
+                        }
+                    }
+                }
+
+                .content {
+                    p {
+                        &.Price {
+                            color: #d0011b;
+                            font-size: 40px;
+
+                            span {
+                                font-size: 16px;
+                                em {
+                                    font-size: 14px;
+                                    background: #f6d7d7;
+                                }
+                            }
+                        }
+                        &.Detail{
+                            font-weight: 500;
+                            color: #333;
+                        }
+
+                        &.QuantitySell {
+                            opacity: 0.7;
+                        }
+
+                        &.Amount{
+                            input{
+                                margin-left: 10px;
+                                width: 50px;
+                            }
+                        }
+                    }
+
+                    input{
+                        text-align: center;
+                        font-weight: 500;
+                        &.basket {
+                            color: #d0011b;
+                            background: #f2c9c9;
+                            padding: 8px 30px;
+                            border: 1px solid #d0011b;
+
+                            i {
+                                margin-right: 10px;
+                            }
+
+                            &:hover {
+                                cursor: pointer;
+                                text-decoration: none;
+                                opacity: 0.9;
+                            }
+                        }
+
+                        &.BuyNow {
+                            color: #fff;
+                            background: #d0011b;
+                            padding: 9px 30px;
+                            border: none;
+                            &:hover {
+                                cursor: pointer;
+                                text-decoration: none;
+                                opacity: 0.8;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

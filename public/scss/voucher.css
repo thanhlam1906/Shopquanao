@@ -1,0 +1,173 @@
+p {
+  margin: 0;
+}
+
+b-body .box {
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+b-body .box .update-js .title {
+  width: 150px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 20px 0 0 20px;
+  padding: 0 0 0 18px;
+  border-bottom: 2px solid #d70404;
+}
+b-body .box .update-js form {
+  margin-left: 20px;
+}
+b-body .box .update-js form input {
+  width: 100%;
+  padding-left: 5px;
+  margin-bottom: 20px;
+}
+b-body .box .update-js form input[type=submit] {
+  width: 150px;
+  border-radius: 5px;
+}
+b-body .box .listVoucher {
+  border-left: 1px solid #e6e6e6;
+}
+b-body .box .listVoucher .title {
+  width: 150px;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 20px 0 0 0;
+  padding: 0 0 0 12px;
+  border-bottom: 2px solid #d70404;
+}
+b-body .box .listVoucher .boxList {
+  width: 100%;
+  height: 460px;
+  padding-right: 15px;
+  margin-top: 10px;
+  overflow-y: scroll;
+}
+b-body .box .listVoucher .boxList .voucher {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+b-body .box .listVoucher .boxList .voucher .v-left {
+  justify-content: center;
+  align-items: center;
+  background: #fe0303;
+  width: 30%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+b-body .box .listVoucher .boxList .voucher .v-left span img {
+  width: 30px;
+}
+b-body .box .listVoucher .boxList .voucher .v-left span .id {
+  color: #000;
+  font-weight: 500;
+}
+b-body .box .listVoucher .boxList .voucher .text {
+  padding: 5px;
+}
+b-body .box .listVoucher .boxList .voucher .text .sale {
+  font-weight: 600;
+  font-size: 15px;
+}
+b-body .box .listVoucher .boxList .voucher .text .detail {
+  font-size: 11px;
+}
+b-body .box .listVoucher .boxList .voucher .text .drought {
+  font-size: 10px;
+}
+b-body .box .listVoucher .boxList .voucher .text a {
+  font-size: 10px;
+}
+b-body .box .listVoucher .boxList .voucher .text a.btn-update {
+  padding: 2px 5px;
+  background: #c7b303;
+  color: #000;
+  border-radius: 2px;
+}
+b-body .box .listVoucher .boxList .voucher .text a.btn-update:hover {
+  text-decoration: none;
+  background: #d7d704;
+}
+b-body .box .listVoucher .boxList .voucher .text a.btn-delete {
+  padding: 2px 5px;
+  background: #e60808;
+  color: #fff;
+  border-radius: 2px;
+}
+b-body .box .listVoucher .boxList .voucher .text a.btn-delete:hover {
+  text-decoration: none;
+  background: #d70404;
+}
+
+.modal-editVoucher {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: none;
+}
+.modal-editVoucher.open {
+  display: flex;
+}
+.modal-editVoucher .modal-box {
+  position: fixed;
+  margin-top: 150px;
+  padding: 10px;
+  width: 600px;
+  height: 380px;
+  background: #fff;
+  border-radius: 10px;
+}
+.modal-editVoucher .modal-box .m-header {
+  display: flex;
+  justify-content: space-between;
+}
+.modal-editVoucher .modal-box .m-header h6 {
+  width: 120px;
+  margin-top: 8px;
+  padding: 0 13px;
+  border-bottom: 2px solid #d0011b;
+}
+.modal-editVoucher .modal-box .m-header span {
+  color: #d0011b;
+  font-size: 18px;
+}
+.modal-editVoucher .modal-box .m-header span:hover {
+  cursor: pointer;
+}
+.modal-editVoucher .modal-box .m-body {
+  width: 100%;
+  height: 280px;
+  padding: 0 20px 20px 20px;
+}
+.modal-editVoucher .modal-box .m-body form {
+  width: 100%;
+}
+.modal-editVoucher .modal-box .m-body form input {
+  width: 100%;
+  margin-bottom: 23px;
+  padding: 2px 5px;
+}
+.modal-editVoucher .modal-box .m-body form input[type=submit] {
+  width: 100px;
+}
+.modal-editVoucher .modal-box .m-footer {
+  margin-top: 5px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.modal-editVoucher .modal-box .m-footer button {
+  padding: 0 10px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.modal-editVoucher .modal-box .m-footer button:hover {
+  background-color: #c82333;
+}/*# sourceMappingURL=voucher.css.map */
